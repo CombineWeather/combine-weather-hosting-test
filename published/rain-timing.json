@@ -1,22 +1,59 @@
 {
-  "day": "2026-12-12",
+  "day": "2026-12-13",
   "gauge": {
-    "first": null,
-    "peak_at": "2026-12-12T06:15:00+00:00",
-    "peak": 0.0,
+    "first": "2026-12-13T22:00:00+00:00",
+    "peak_at": "2026-12-13T22:45:00+00:00",
+    "peak": 0.13,
     "count": 96,
     "expected": 96
   },
   "radar": {
-    "first": null,
-    "peak_at": null,
-    "peak": null,
-    "count": 0,
+    "first": "2026-12-13T21:55:00+00:00",
+    "peak_at": "2026-12-13T23:45:00+00:00",
+    "peak": 41.5,
+    "count": 39,
     "expected": 288
   },
-  "actual_rain_onset_cst": null,
-  "first_sensor": null,
+  "actual_rain_onset_cst": "2026-12-13T15:55:00-06:00",
+  "first_sensor": "IEM radar over Combine",
   "earlier_coverage_incomplete": true,
-  "grades": [],
+  "grades": [
+    {
+      "source": "Combine Weather",
+      "edition": "pm",
+      "issued": "2026-12-11T17:05:33-06:00",
+      "status": "provisional",
+      "offset_minutes": null,
+      "observed_offset_minutes": 0,
+      "callout": "IEM radar over Combine first detected its threshold at Dec 13 03:55 PM CST, inside the Dec 13 12:00 PM CST to Dec 13 06:00 PM CST window. Earlier readings are missing; timing is ungraded."
+    },
+    {
+      "source": "Combine Weather",
+      "edition": "am",
+      "issued": "2026-12-12T06:01:56-06:00",
+      "status": "provisional",
+      "offset_minutes": null,
+      "observed_offset_minutes": 0,
+      "callout": "IEM radar over Combine first detected its threshold at Dec 13 03:55 PM CST, inside the Dec 13 12:00 PM CST to Dec 13 06:00 PM CST window. Earlier readings are missing; timing is ungraded."
+    },
+    {
+      "source": "Combine Weather",
+      "edition": "pm",
+      "issued": "2026-12-12T17:00:48-06:00",
+      "status": "provisional",
+      "offset_minutes": null,
+      "observed_offset_minutes": 0,
+      "callout": "IEM radar over Combine first detected its threshold at Dec 13 03:55 PM CST, inside the Dec 13 01:00 PM CST to Dec 13 05:00 PM CST window. Earlier readings are missing; timing is ungraded."
+    },
+    {
+      "source": "Combine Weather",
+      "edition": "am",
+      "issued": "2026-12-13T06:09:19-06:00",
+      "status": "provisional",
+      "offset_minutes": null,
+      "observed_offset_minutes": 0,
+      "callout": "IEM radar over Combine first detected its threshold at Dec 13 03:55 PM CST, inside the Dec 13 01:00 PM CST to Dec 13 05:00 PM CST window. Earlier readings are missing; timing is ungraded."
+    }
+  ],
   "radar_frame_failures": 0
 }
