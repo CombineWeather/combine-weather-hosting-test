@@ -1,0 +1,1219 @@
+{
+  "sources": [
+    "Combine Weather",
+    "WFAA",
+    "NBC 5",
+    "FOX 4",
+    "CBS 11",
+    "NWS Fort Worth",
+    "SPC",
+    "Evan Andrews",
+    "Steve McCauley"
+  ],
+  "rows": [
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-06",
+      "horizon": 0,
+      "edition": "am",
+      "amount": null,
+      "parts": {
+        "rain": null,
+        "temperature": 95.0
+      },
+      "weight": 35,
+      "points": 95.0,
+      "fields": [
+        "low_f"
+      ],
+      "high": null,
+      "issued": "2026-12-06T06:09:03-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-06",
+      "horizon": 0,
+      "edition": "legacy",
+      "amount": 0.16999999999999998,
+      "parts": {
+        "rain": 90.99999999999999,
+        "temperature": 92.5,
+        "wind": 95.36,
+        "severe": 100
+      },
+      "weight": 100,
+      "points": 93.979,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 73,
+      "issued": "2026-12-05T22:52:41-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-07",
+      "horizon": 0,
+      "edition": "am",
+      "amount": null,
+      "parts": {
+        "rain": null,
+        "temperature": 90.0
+      },
+      "weight": 35,
+      "points": 90.0,
+      "fields": [
+        "high_f",
+        "low_f"
+      ],
+      "high": 55,
+      "issued": "2026-12-07T06:05:48-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-07",
+      "horizon": 1,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.75,
+        "temperature": 90.0,
+        "wind": 87.44
+      },
+      "weight": 80,
+      "points": 93.17625000000001,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 55,
+      "issued": "2026-12-06T06:09:03-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-07",
+      "horizon": 1,
+      "edition": "legacy",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.75,
+        "temperature": 90.0,
+        "wind": 83.44
+      },
+      "weight": 80,
+      "points": 92.42625000000001,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 55,
+      "issued": "2026-12-05T22:52:41-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-07",
+      "horizon": 1,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.96000000000001,
+        "temperature": 90.0,
+        "wind": 87.44
+      },
+      "weight": 80,
+      "points": 93.255,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 55,
+      "issued": "2026-12-06T17:06:25-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-08",
+      "horizon": 0,
+      "edition": "am",
+      "amount": null,
+      "parts": {
+        "rain": null,
+        "temperature": 75.0
+      },
+      "weight": 35,
+      "points": 75.0,
+      "fields": [
+        "high_f"
+      ],
+      "high": 58,
+      "issued": "2026-12-08T06:00:16-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-08",
+      "horizon": 1,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.96000000000001,
+        "temperature": 77.5,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 90.14125,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph"
+      ],
+      "high": 56,
+      "issued": "2026-12-07T06:05:48-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-08",
+      "horizon": 1,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.96000000000001,
+        "temperature": 85.0,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 93.4225,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph"
+      ],
+      "high": 58,
+      "issued": "2026-12-07T17:00:05-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-08",
+      "horizon": 2,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.75,
+        "temperature": 82.5,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 92.25,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph"
+      ],
+      "high": 57,
+      "issued": "2026-12-06T06:09:03-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-08",
+      "horizon": 2,
+      "edition": "legacy",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.75,
+        "temperature": 82.5,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 92.25,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph"
+      ],
+      "high": 57,
+      "issued": "2026-12-05T22:52:41-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-08",
+      "horizon": 2,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.96000000000001,
+        "temperature": 77.5,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 90.14125,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph"
+      ],
+      "high": 56,
+      "issued": "2026-12-06T17:06:25-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-09",
+      "horizon": 0,
+      "edition": "am",
+      "amount": null,
+      "parts": {
+        "rain": null,
+        "temperature": 90.0
+      },
+      "weight": 35,
+      "points": 90.0,
+      "fields": [
+        "high_f"
+      ],
+      "high": 65,
+      "issued": "2026-12-09T06:00:10-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-09",
+      "horizon": 1,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 97.75,
+        "temperature": 90.0,
+        "wind": 89.36
+      },
+      "weight": 80,
+      "points": 92.78625,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph"
+      ],
+      "high": 63,
+      "issued": "2026-12-08T06:00:16-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-09",
+      "horizon": 1,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.0,
+        "temperature": 92.5,
+        "wind": 93.36
+      },
+      "weight": 80,
+      "points": 95.09875,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph"
+      ],
+      "high": 64,
+      "issued": "2026-12-08T17:04:34-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-09",
+      "horizon": 2,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 97.75,
+        "temperature": 80.0,
+        "wind": 85.36
+      },
+      "weight": 80,
+      "points": 87.66125,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph"
+      ],
+      "high": 60,
+      "issued": "2026-12-07T06:05:48-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-09",
+      "horizon": 2,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.0,
+        "temperature": 85.0,
+        "wind": 93.36
+      },
+      "weight": 80,
+      "points": 91.8175,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph"
+      ],
+      "high": 62,
+      "issued": "2026-12-07T17:00:05-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-09",
+      "horizon": 3,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.0,
+        "temperature": 75.0,
+        "wind": 85.36
+      },
+      "weight": 80,
+      "points": 85.9425,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph"
+      ],
+      "high": 59,
+      "issued": "2026-12-06T17:06:25-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-10",
+      "horizon": 0,
+      "edition": "am",
+      "amount": null,
+      "parts": {
+        "rain": null,
+        "temperature": 100
+      },
+      "weight": 35,
+      "points": 100.0,
+      "fields": [
+        "high_f"
+      ],
+      "high": 64,
+      "issued": "2026-12-10T06:06:09-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-10",
+      "horizon": 1,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.96000000000001,
+        "temperature": 92.5,
+        "wind": 95.44
+      },
+      "weight": 80,
+      "points": 95.84875,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 63,
+      "issued": "2026-12-09T06:00:10-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-10",
+      "horizon": 1,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.96000000000001,
+        "temperature": 90.0,
+        "wind": 95.44
+      },
+      "weight": 80,
+      "points": 94.755,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 64,
+      "issued": "2026-12-09T17:06:35-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-10",
+      "horizon": 2,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.96000000000001,
+        "temperature": 95.0,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 97.7975,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 63,
+      "issued": "2026-12-08T06:00:16-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-10",
+      "horizon": 2,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.96000000000001,
+        "temperature": 92.5,
+        "wind": 95.44
+      },
+      "weight": 80,
+      "points": 95.84875,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 63,
+      "issued": "2026-12-08T17:04:34-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-10",
+      "horizon": 3,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.96000000000001,
+        "temperature": 95.0,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 97.7975,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 62,
+      "issued": "2026-12-07T17:00:05-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-11",
+      "horizon": 0,
+      "edition": "am",
+      "amount": null,
+      "parts": {
+        "rain": null,
+        "temperature": 90.0
+      },
+      "weight": 35,
+      "points": 90.0,
+      "fields": [
+        "high_f"
+      ],
+      "high": 69,
+      "issued": "2026-12-11T06:00:36-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-11",
+      "horizon": 1,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.0,
+        "temperature": 80.0,
+        "wind": 98.44
+      },
+      "weight": 80,
+      "points": 90.58250000000001,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 70,
+      "issued": "2026-12-10T06:06:09-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-11",
+      "horizon": 1,
+      "edition": "pm",
+      "amount": 0.01,
+      "parts": {
+        "rain": 99.0,
+        "temperature": 75.0,
+        "wind": 96.44
+      },
+      "weight": 80,
+      "points": 88.02000000000001,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 68,
+      "issued": "2026-12-10T17:08:14-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-11",
+      "horizon": 2,
+      "edition": "am",
+      "amount": 0.01,
+      "parts": {
+        "rain": 96.0,
+        "temperature": 82.5,
+        "wind": 96.44
+      },
+      "weight": 80,
+      "points": 90.17625000000001,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 69,
+      "issued": "2026-12-09T06:00:10-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-11",
+      "horizon": 2,
+      "edition": "pm",
+      "amount": 0.01,
+      "parts": {
+        "rain": 96.0,
+        "temperature": 80.0,
+        "wind": 96.44
+      },
+      "weight": 80,
+      "points": 89.08250000000001,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 69,
+      "issued": "2026-12-09T17:06:35-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-11",
+      "horizon": 3,
+      "edition": "pm",
+      "amount": 0.01,
+      "parts": {
+        "rain": 97.75,
+        "temperature": 77.5,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 89.3125,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 68,
+      "issued": "2026-12-08T17:04:34-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-12",
+      "horizon": 0,
+      "edition": "am",
+      "amount": null,
+      "parts": {
+        "rain": null,
+        "temperature": 95.0
+      },
+      "weight": 35,
+      "points": 95.0,
+      "fields": [
+        "high_f"
+      ],
+      "high": 77,
+      "issued": "2026-12-12T06:01:56-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-12",
+      "horizon": 1,
+      "edition": "am",
+      "amount": 0.01,
+      "parts": {
+        "rain": 93.75,
+        "temperature": 90.0,
+        "wind": 98.94
+      },
+      "weight": 80,
+      "points": 93.08250000000001,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 76,
+      "issued": "2026-12-11T06:00:36-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-12",
+      "horizon": 1,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.0,
+        "temperature": 92.5,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 96.34375,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 76,
+      "issued": "2026-12-11T17:05:33-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-12",
+      "horizon": 2,
+      "edition": "am",
+      "amount": 0.01,
+      "parts": {
+        "rain": 96.0,
+        "temperature": 92.5,
+        "wind": 98.94
+      },
+      "weight": 80,
+      "points": 95.02000000000001,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 76,
+      "issued": "2026-12-10T06:06:09-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-12",
+      "horizon": 2,
+      "edition": "pm",
+      "amount": 0.01,
+      "parts": {
+        "rain": 93.75,
+        "temperature": 87.5,
+        "wind": 98.94
+      },
+      "weight": 80,
+      "points": 91.98875000000001,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 75,
+      "issued": "2026-12-10T17:08:14-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-12",
+      "horizon": 3,
+      "edition": "pm",
+      "amount": 0.01,
+      "parts": {
+        "rain": 91.0,
+        "temperature": 90.0,
+        "wind": 96.94
+      },
+      "weight": 80,
+      "points": 91.67625000000001,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 76,
+      "issued": "2026-12-09T17:06:35-06:00"
+    }
+  ],
+  "latest": {
+    "day": "2026-12-12",
+    "high_f": 78.0,
+    "low_f": 54.0,
+    "precip_in": 0.0,
+    "wind_mph": 17.26,
+    "gust_mph": 26.47,
+    "warned": false,
+    "warnings": [],
+    "date": "2026-12-12",
+    "station": "KHQZ",
+    "station_name": "Mesquite Metro Airport",
+    "warning_counties": [
+      "TXC113",
+      "TXC257"
+    ],
+    "observations_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=12&year2=2026&month2=12&day2=12",
+    "warnings_url": "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-12T06%3A00%3A00%2B00%3A00&endts=2026-12-13T06%3A00%3A00%2B00%3A00&only_new=false",
+    "retrieved_utc": "2026-12-13T13:58:03.172917+00:00",
+    "errors": [],
+    "precip_as_reported": "0.0",
+    "airport_precip_in": 0.0,
+    "actual_rain": 0.0,
+    "precip_station": "USGS 08062000 near Crandall",
+    "precip_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2026-12-12&endDT=2026-12-13",
+    "intervals_present": 96,
+    "intervals_expected": 96,
+    "rain_status": "complete",
+    "rain_fetch_error": null,
+    "gauge_last_checked_utc": "2026-12-13T13:58:22.510554+00:00",
+    "evidence_files": {
+      "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=12&year2=2026&month2=12&day2=12": "verification/evidence/khqz-2026-12-12-0800.csv.gz",
+      "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-12T06%3A00%3A00%2B00%3A00&endts=2026-12-13T06%3A00%3A00%2B00%3A00&only_new=false": "verification/evidence/warnings-2026-12-12-0800.json.gz",
+      "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2026-12-12&endDT=2026-12-13": "verification/evidence/usgs-2026-12-12-0800.json.gz"
+    },
+    "gauge_evidence": "verification/evidence/usgs-2026-12-12-0800.json.gz",
+    "gauge_qualifiers": [
+      "P"
+    ],
+    "gauge_approval": "Provisional",
+    "gauge_crosscheck_evidence": "verification/evidence/usgs-2026-12-12-0800-continuous.json.gz",
+    "gauge_crosscheck_url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-08062000&parameter_code=00045&time=2026-12-12T06%3A00%3A00Z%2F2026-12-13T06%3A00%3A00Z&limit=1000&f=json"
+  },
+  "benchmarks": [
+    {
+      "day": "2026-12-07",
+      "horizon": 1,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-06T05:06:34-06:00",
+      "captured": "2026-12-06T06:03:55-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 56.0,
+      "high": 55,
+      "ours": 55,
+      "our_issue": "2026-12-06T06:09:03-06:00"
+    },
+    {
+      "day": "2026-12-08",
+      "horizon": 2,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-06T05:06:34-06:00",
+      "captured": "2026-12-06T06:03:55-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 63.0,
+      "high": 57,
+      "ours": 57,
+      "our_issue": "2026-12-06T06:09:03-06:00"
+    },
+    {
+      "day": "2026-12-07",
+      "horizon": 1,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-06T12:26:39-06:00",
+      "captured": "2026-12-06T17:04:06-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 56.0,
+      "high": 55,
+      "ours": 55,
+      "our_issue": "2026-12-06T17:06:25-06:00"
+    },
+    {
+      "day": "2026-12-08",
+      "horizon": 2,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-06T12:26:39-06:00",
+      "captured": "2026-12-06T17:04:06-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 63.0,
+      "high": 56,
+      "ours": 56,
+      "our_issue": "2026-12-06T17:06:25-06:00"
+    },
+    {
+      "day": "2026-12-09",
+      "horizon": 3,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-06T12:26:39-06:00",
+      "captured": "2026-12-06T17:04:06-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 67.0,
+      "high": 59,
+      "ours": 59,
+      "our_issue": "2026-12-06T17:06:25-06:00"
+    },
+    {
+      "day": "2026-12-07",
+      "horizon": 0,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-07T05:06:46-06:00",
+      "captured": "2026-12-07T06:03:12-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 56.0,
+      "high": 55,
+      "ours": 55,
+      "our_issue": "2026-12-07T06:05:48-06:00"
+    },
+    {
+      "day": "2026-12-08",
+      "horizon": 1,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-07T05:06:46-06:00",
+      "captured": "2026-12-07T06:03:12-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 63.0,
+      "high": 57,
+      "ours": 56,
+      "our_issue": "2026-12-07T06:05:48-06:00"
+    },
+    {
+      "day": "2026-12-09",
+      "horizon": 2,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-07T05:06:46-06:00",
+      "captured": "2026-12-07T06:03:12-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 67.0,
+      "high": 60,
+      "ours": 60,
+      "our_issue": "2026-12-07T06:05:48-06:00"
+    },
+    {
+      "day": "2026-12-08",
+      "horizon": 1,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-07T12:21:30-06:00",
+      "captured": "2026-12-07T16:58:06-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 63.0,
+      "high": 59,
+      "ours": 58,
+      "our_issue": "2026-12-07T17:00:05-06:00"
+    },
+    {
+      "day": "2026-12-09",
+      "horizon": 2,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-07T12:21:30-06:00",
+      "captured": "2026-12-07T16:58:06-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 67.0,
+      "high": 61,
+      "ours": 62,
+      "our_issue": "2026-12-07T17:00:05-06:00"
+    },
+    {
+      "day": "2026-12-10",
+      "horizon": 3,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-07T12:21:30-06:00",
+      "captured": "2026-12-07T16:58:06-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 64.0,
+      "high": 62,
+      "ours": 62,
+      "our_issue": "2026-12-07T17:00:05-06:00"
+    },
+    {
+      "day": "2026-12-08",
+      "horizon": 0,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-08T05:07:01-06:00",
+      "captured": "2026-12-08T05:57:00-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 63.0,
+      "high": 59,
+      "ours": 58,
+      "our_issue": "2026-12-08T06:00:16-06:00"
+    },
+    {
+      "day": "2026-12-09",
+      "horizon": 1,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-08T05:07:01-06:00",
+      "captured": "2026-12-08T05:57:00-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 67.0,
+      "high": 64,
+      "ours": 63,
+      "our_issue": "2026-12-08T06:00:16-06:00"
+    },
+    {
+      "day": "2026-12-10",
+      "horizon": 2,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-08T05:07:01-06:00",
+      "captured": "2026-12-08T05:57:00-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 64.0,
+      "high": 63,
+      "ours": 63,
+      "our_issue": "2026-12-08T06:00:16-06:00"
+    },
+    {
+      "day": "2026-12-09",
+      "horizon": 1,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-08T15:21:09-06:00",
+      "captured": "2026-12-08T17:01:26-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 67.0,
+      "high": 65,
+      "ours": 64,
+      "our_issue": "2026-12-08T17:04:34-06:00"
+    },
+    {
+      "day": "2026-12-10",
+      "horizon": 2,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-08T15:21:09-06:00",
+      "captured": "2026-12-08T17:01:26-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 64.0,
+      "high": 64,
+      "ours": 63,
+      "our_issue": "2026-12-08T17:04:34-06:00"
+    },
+    {
+      "day": "2026-12-11",
+      "horizon": 3,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-08T15:21:09-06:00",
+      "captured": "2026-12-08T17:01:26-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.0,
+      "high": 69,
+      "ours": 68,
+      "our_issue": "2026-12-08T17:04:34-06:00"
+    },
+    {
+      "day": "2026-12-09",
+      "horizon": 0,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-09T05:06:23-06:00",
+      "captured": "2026-12-09T05:57:20-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 67.0,
+      "high": 66,
+      "ours": 65,
+      "our_issue": "2026-12-09T06:00:10-06:00"
+    },
+    {
+      "day": "2026-12-10",
+      "horizon": 1,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-09T05:06:23-06:00",
+      "captured": "2026-12-09T05:57:20-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 64.0,
+      "high": 64,
+      "ours": 63,
+      "our_issue": "2026-12-09T06:00:10-06:00"
+    },
+    {
+      "day": "2026-12-11",
+      "horizon": 2,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-09T05:06:23-06:00",
+      "captured": "2026-12-09T05:57:20-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.0,
+      "high": 69,
+      "ours": 69,
+      "our_issue": "2026-12-09T06:00:10-06:00"
+    },
+    {
+      "day": "2026-12-10",
+      "horizon": 1,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-09T16:11:37-06:00",
+      "captured": "2026-12-09T17:02:51-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 64.0,
+      "high": 65,
+      "ours": 64,
+      "our_issue": "2026-12-09T17:06:35-06:00"
+    },
+    {
+      "day": "2026-12-11",
+      "horizon": 2,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-09T16:11:37-06:00",
+      "captured": "2026-12-09T17:02:51-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.0,
+      "high": 70,
+      "ours": 69,
+      "our_issue": "2026-12-09T17:06:35-06:00"
+    },
+    {
+      "day": "2026-12-12",
+      "horizon": 3,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-09T16:11:37-06:00",
+      "captured": "2026-12-09T17:02:51-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 78.0,
+      "high": 77,
+      "ours": 76,
+      "our_issue": "2026-12-09T17:06:35-06:00"
+    },
+    {
+      "day": "2026-12-10",
+      "horizon": 0,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-10T05:06:30-06:00",
+      "captured": "2026-12-10T06:04:13-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 64.0,
+      "high": 65,
+      "ours": 64,
+      "our_issue": "2026-12-10T06:06:09-06:00"
+    },
+    {
+      "day": "2026-12-11",
+      "horizon": 1,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-10T05:06:30-06:00",
+      "captured": "2026-12-10T06:04:13-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.0,
+      "high": 71,
+      "ours": 70,
+      "our_issue": "2026-12-10T06:06:09-06:00"
+    },
+    {
+      "day": "2026-12-12",
+      "horizon": 2,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-10T05:06:30-06:00",
+      "captured": "2026-12-10T06:04:13-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 78.0,
+      "high": 78,
+      "ours": 76,
+      "our_issue": "2026-12-10T06:06:09-06:00"
+    },
+    {
+      "day": "2026-12-11",
+      "horizon": 1,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-10T16:57:04-06:00",
+      "captured": "2026-12-10T17:06:08-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.0,
+      "high": 70,
+      "ours": 68,
+      "our_issue": "2026-12-10T17:08:14-06:00"
+    },
+    {
+      "day": "2026-12-12",
+      "horizon": 2,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-10T16:57:04-06:00",
+      "captured": "2026-12-10T17:06:08-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 78.0,
+      "high": 76,
+      "ours": 75,
+      "our_issue": "2026-12-10T17:08:14-06:00"
+    },
+    {
+      "day": "2026-12-11",
+      "horizon": 0,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-11T05:06:28-06:00",
+      "captured": "2026-12-11T05:57:14-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.0,
+      "high": 69,
+      "ours": 69,
+      "our_issue": "2026-12-11T06:00:36-06:00"
+    },
+    {
+      "day": "2026-12-12",
+      "horizon": 1,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-11T05:06:28-06:00",
+      "captured": "2026-12-11T05:57:14-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 78.0,
+      "high": 78,
+      "ours": 76,
+      "our_issue": "2026-12-11T06:00:36-06:00"
+    },
+    {
+      "day": "2026-12-12",
+      "horizon": 0,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-12T05:06:33-06:00",
+      "captured": "2026-12-12T05:59:58-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 78.0,
+      "high": 79,
+      "ours": 77,
+      "our_issue": "2026-12-12T06:01:56-06:00"
+    }
+  ]
+}

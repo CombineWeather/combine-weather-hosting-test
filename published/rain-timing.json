@@ -1,0 +1,22 @@
+{
+  "day": "2026-12-12",
+  "gauge": {
+    "first": null,
+    "peak_at": "2026-12-12T06:15:00+00:00",
+    "peak": 0.0,
+    "count": 96,
+    "expected": 96
+  },
+  "radar": {
+    "first": null,
+    "peak_at": null,
+    "peak": null,
+    "count": 0,
+    "expected": 288
+  },
+  "actual_rain_onset_cst": null,
+  "first_sensor": null,
+  "earlier_coverage_incomplete": true,
+  "grades": [],
+  "radar_frame_failures": 0
+}

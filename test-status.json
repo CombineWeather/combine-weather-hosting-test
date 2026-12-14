@@ -1,0 +1,14 @@
+{
+  "test_only": true,
+  "mode": "capture",
+  "run_id": "49192856311",
+  "checked_utc": "2026-12-14T01:37:02.108721+00:00",
+  "snapshot": "2026-12-13-pm-bd877e89920b3a37.json",
+  "sha256": "bd877e89920b3a37cb712496ebe2cbea65f6a85b4a342e78c6f20ce265ce5fe0",
+  "restored_files": 6,
+  "history_snapshots": 1,
+  "source_cutoff": "2026-12-13T17:00:00-06:00",
+  "source_edition": "pm",
+  "source_snapshot_day": "2026-12-13",
+  "source_captured_utc": "2026-12-14T01:37:02.099216+00:00"
+}
