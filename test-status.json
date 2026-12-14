@@ -1,8 +1,8 @@
 {
   "test_only": true,
-  "mode": "recover",
-  "run_id": "49193018240",
-  "checked_utc": "2026-12-14T01:38:22.193226+00:00",
+  "mode": "capture",
+  "run_id": "49193341168",
+  "checked_utc": "2026-12-14T01:41:22.163273+00:00",
   "snapshot": "2026-12-13-pm-bd877e89920b3a37.json",
   "sha256": "bd877e89920b3a37cb712496ebe2cbea65f6a85b4a342e78c6f20ce265ce5fe0",
   "restored_files": 6,
