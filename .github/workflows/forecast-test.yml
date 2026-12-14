@@ -1,5 +1,8 @@
 name: Forecast publishing and recovery test
 on:
+  schedule:
+    - cron: "0 6,17 * * *"
+      timezone: America/Chicago
   workflow_dispatch:
     inputs:
       mode:
@@ -18,13 +21,19 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 55
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Capture or recover public forecast data
         env:
-          TEST_MODE: ${{ inputs.mode }}
-        run: python3 publish_forecasts.py --mode "$TEST_MODE"
+          TEST_MODE: ${{ inputs.mode || 'capture' }}
+          TEST_EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$TEST_EVENT" = "schedule" ]; then
+            python3 publish_forecasts.py --mode capture --scheduled
+          else
+            python3 publish_forecasts.py --mode "$TEST_MODE"
+          fi
       - name: Save durable history and publish
         run: |
           git config user.name 'github-actions[bot]'
