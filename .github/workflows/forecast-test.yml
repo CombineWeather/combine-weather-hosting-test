@@ -1,0 +1,35 @@
+name: Forecast publishing and recovery test
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Capture public forecasts or recover the saved snapshot
+        required: true
+        default: capture
+        type: choice
+        options:
+          - capture
+          - recover
+permissions:
+  contents: write
+concurrency:
+  group: forecast-hosting-test
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture or recover public forecast data
+        env:
+          TEST_MODE: ${{ inputs.mode }}
+        run: python3 publish_forecasts.py --mode "$TEST_MODE"
+      - name: Save durable history and publish
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add history published latest-snapshot.txt test-status.json index.html
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Publish forecast hosting test and saved snapshot'
+          git push origin HEAD:main
