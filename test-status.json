@@ -1,14 +1,14 @@
 {
   "test_only": true,
   "mode": "capture",
-  "run_id": "49797574349",
-  "checked_utc": "2026-12-16T12:33:42.579980+00:00",
-  "snapshot": "2026-12-16-am-4666767499e155d0.json",
-  "sha256": "4666767499e155d091964e727d88c85638ebb762dc4c871750a8b51f8af98de2",
+  "run_id": "49930360882",
+  "checked_utc": "2026-12-16T23:20:10.560829+00:00",
+  "snapshot": "2026-12-16-pm-1e3d1e0a5e7c9b51.json",
+  "sha256": "1e3d1e0a5e7c9b516e998d6f98a59598ce89a7e8a0e6bfb617b30fc79fa9bd15",
   "restored_files": 6,
-  "history_snapshots": 6,
-  "source_cutoff": "2026-12-16T06:00:00-06:00",
-  "source_edition": "am",
+  "history_snapshots": 7,
+  "source_cutoff": "2026-12-16T17:00:00-06:00",
+  "source_edition": "pm",
   "source_snapshot_day": "2026-12-16",
-  "source_captured_utc": "2026-12-16T12:33:42.566349+00:00"
+  "source_captured_utc": "2026-12-16T23:20:10.542982+00:00"
 }
