@@ -1,22 +1,22 @@
 {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "gauge": {
-    "first": null,
-    "peak_at": "2026-12-22T06:15:00+00:00",
-    "peak": 0.0,
+    "first": "2026-12-23T08:45:00+00:00",
+    "peak_at": "2026-12-23T08:45:00+00:00",
+    "peak": 0.01,
     "count": 96,
     "expected": 96
   },
   "radar": {
-    "first": null,
-    "peak_at": "2026-12-23T05:55:00+00:00",
-    "peak": 26.5,
-    "count": 1,
+    "first": "2026-12-23T07:25:00+00:00",
+    "peak_at": "2026-12-23T07:35:00+00:00",
+    "peak": 40.0,
+    "count": 24,
     "expected": 288
   },
-  "actual_rain_onset_cst": null,
-  "first_sensor": null,
+  "actual_rain_onset_cst": "2026-12-23T01:25:00-06:00",
+  "first_sensor": "IEM radar over Combine",
   "earlier_coverage_incomplete": true,
   "grades": [],
-  "radar_frame_failures": 0
+  "radar_frame_failures": 52
 }
