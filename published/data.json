@@ -2157,10 +2157,10 @@
       "amount": null,
       "parts": {
         "rain": null,
-        "temperature": 88.0
+        "temperature": 90.0
       },
       "weight": 35,
-      "points": 88.0,
+      "points": 90.0,
       "fields": [
         "high_f"
       ],
@@ -2175,11 +2175,11 @@
       "amount": 0.0,
       "parts": {
         "rain": 99.96000000000001,
-        "temperature": 85.5,
+        "temperature": 87.5,
         "wind": 98.82
       },
       "weight": 80,
-      "points": 93.42,
+      "points": 94.295,
       "fields": [
         "high_f",
         "low_f",
@@ -2197,11 +2197,11 @@
       "amount": 0.0,
       "parts": {
         "rain": 99.75,
-        "temperature": 85.5,
+        "temperature": 87.5,
         "wind": 94.82
       },
       "weight": 80,
-      "points": 92.59125,
+      "points": 93.46625,
       "fields": [
         "high_f",
         "low_f",
@@ -2241,11 +2241,11 @@
       "amount": 0.0,
       "parts": {
         "rain": 99.96000000000001,
-        "temperature": 88.0,
+        "temperature": 90.0,
         "wind": 96.82
       },
       "weight": 80,
-      "points": 94.13875,
+      "points": 95.01375,
       "fields": [
         "high_f",
         "low_f",
@@ -2280,8 +2280,8 @@
   ],
   "latest": {
     "day": "2026-12-24",
-    "high_f": 44.6,
-    "low_f": 28.4,
+    "high_f": 45.0,
+    "low_f": 28.0,
     "precip_in": 0.0,
     "wind_mph": 13.81,
     "gust_mph": 18.41,
@@ -2296,10 +2296,10 @@
     ],
     "observations_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=24&year2=2026&month2=12&day2=24",
     "warnings_url": "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-24T06%3A00%3A00%2B00%3A00&endts=2026-12-25T06%3A00%3A00%2B00%3A00&only_new=false",
-    "retrieved_utc": "2026-12-25T12:05:02.856641+00:00",
+    "retrieved_utc": "2026-12-25T13:58:21.509512+00:00",
     "errors": [],
-    "precip_as_reported": "None",
-    "airport_precip_in": null,
+    "precip_as_reported": "0.0",
+    "airport_precip_in": 0.0,
     "actual_rain": 0.0,
     "precip_station": "USGS 08062000 near Crandall",
     "precip_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2026-12-24&endDT=2026-12-25",
@@ -2307,13 +2307,52 @@
     "intervals_expected": 96,
     "rain_status": "complete",
     "rain_fetch_error": null,
-    "gauge_evidence": "verification/evidence/obs-2026-12-24-fc11fadb5fa17755.gz",
     "evidence_files": {
-      "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=24&year2=2026&month2=12&day2=24": "verification/evidence/obs-2026-12-24-8e6e56199267ebb9.gz",
+      "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=24&year2=2026&month2=12&day2=24": "verification/evidence/obs-2026-12-24-22fe9179d1dbdc0d.gz",
       "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-24T06%3A00%3A00%2B00%3A00&endts=2026-12-25T06%3A00%3A00%2B00%3A00&only_new=false": "verification/evidence/obs-2026-12-24-7d09e532fc380630.gz",
-      "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2026-12-24&endDT=2026-12-25": "verification/evidence/obs-2026-12-24-fc11fadb5fa17755.gz"
+      "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2026-12-24&endDT=2026-12-25": "verification/evidence/obs-2026-12-24-024530e1bef79371.gz"
     },
-    "gauge_approval": "Provisional"
+    "gauge_evidence": "verification/evidence/obs-2026-12-24-024530e1bef79371.gz",
+    "gauge_approval": "Provisional",
+    "revisions": [
+      {
+        "high_f": 44.6,
+        "low_f": 28.4,
+        "precip_in": 0.0,
+        "wind_mph": 13.81,
+        "gust_mph": 18.41,
+        "warned": false,
+        "warnings": [],
+        "date": "2026-12-24",
+        "station": "KHQZ",
+        "station_name": "Mesquite Metro Airport",
+        "warning_counties": [
+          "TXC113",
+          "TXC257"
+        ],
+        "observations_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=24&year2=2026&month2=12&day2=24",
+        "warnings_url": "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-24T06%3A00%3A00%2B00%3A00&endts=2026-12-25T06%3A00%3A00%2B00%3A00&only_new=false",
+        "retrieved_utc": "2026-12-25T12:05:02.856641+00:00",
+        "errors": [],
+        "precip_as_reported": "None",
+        "airport_precip_in": null,
+        "actual_rain": 0.0,
+        "precip_station": "USGS 08062000 near Crandall",
+        "precip_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2026-12-24&endDT=2026-12-25",
+        "intervals_present": 96,
+        "intervals_expected": 96,
+        "rain_status": "complete",
+        "rain_fetch_error": null,
+        "gauge_evidence": "verification/evidence/obs-2026-12-24-fc11fadb5fa17755.gz",
+        "day": "2026-12-24",
+        "evidence_files": {
+          "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=24&year2=2026&month2=12&day2=24": "verification/evidence/obs-2026-12-24-8e6e56199267ebb9.gz",
+          "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-24T06%3A00%3A00%2B00%3A00&endts=2026-12-25T06%3A00%3A00%2B00%3A00&only_new=false": "verification/evidence/obs-2026-12-24-7d09e532fc380630.gz",
+          "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2026-12-24&endDT=2026-12-25": "verification/evidence/obs-2026-12-24-fc11fadb5fa17755.gz"
+        },
+        "gauge_approval": "Provisional"
+      }
+    ]
   },
   "benchmarks": [
     {
@@ -3234,7 +3273,7 @@
       "issued": "2026-12-21T12:26:20-06:00",
       "captured": "2026-12-21T17:03:18.333264-06:00",
       "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
-      "actual": 44.6,
+      "actual": 45.0,
       "high": 52,
       "ours": 50,
       "our_issue": "2026-12-21T17:05:33-06:00"
@@ -3273,7 +3312,7 @@
       "issued": "2026-12-22T05:51:18-06:00",
       "captured": "2026-12-22T05:59:47.737827-06:00",
       "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
-      "actual": 44.6,
+      "actual": 45.0,
       "high": 52,
       "ours": 48,
       "our_issue": "2026-12-22T06:00:01-06:00"
@@ -3299,7 +3338,7 @@
       "issued": "2026-12-22T12:26:40-06:00",
       "captured": "2026-12-22T16:59:51.513663-06:00",
       "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
-      "actual": 44.6,
+      "actual": 45.0,
       "high": 52,
       "ours": 49,
       "our_issue": "2026-12-22T17:00:00-06:00"
@@ -3312,7 +3351,7 @@
       "issued": "2026-12-23T05:06:25-06:00",
       "captured": "2026-12-23T06:01:38.729997-06:00",
       "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
-      "actual": 44.6,
+      "actual": 45.0,
       "high": 51,
       "ours": 50,
       "our_issue": "2026-12-23T06:03:40-06:00"
@@ -3325,7 +3364,7 @@
       "issued": "2026-12-23T12:26:28-06:00",
       "captured": "2026-12-23T16:59:50.887763-06:00",
       "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
-      "actual": 44.6,
+      "actual": 45.0,
       "high": 50,
       "ours": 49,
       "our_issue": "2026-12-23T17:00:15-06:00"
@@ -3338,7 +3377,7 @@
       "issued": "2026-12-24T05:06:24-06:00",
       "captured": "2026-12-24T05:59:57.751733-06:00",
       "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
-      "actual": 44.6,
+      "actual": 45.0,
       "high": 48,
       "ours": 47,
       "our_issue": "2026-12-24T06:00:06-06:00"
