@@ -2404,43 +2404,172 @@
       ],
       "high": 62,
       "issued": "2026-12-22T17:00:00-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-26",
+      "horizon": 0,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.99,
+        "temperature": 87.00000000000003,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 94.30875,
+      "fields": [
+        "high_f",
+        "gust_mph"
+      ],
+      "high": 69,
+      "issued": "2026-12-26T06:01:39-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-26",
+      "horizon": 1,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.96000000000001,
+        "temperature": 84.25,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 93.094375,
+      "fields": [
+        "high_f",
+        "low_f",
+        "gust_mph"
+      ],
+      "high": 68,
+      "issued": "2026-12-25T06:04:33-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-26",
+      "horizon": 1,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.99,
+        "temperature": 81.75,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 92.011875,
+      "fields": [
+        "high_f",
+        "low_f",
+        "gust_mph"
+      ],
+      "high": 68,
+      "issued": "2026-12-25T17:00:09-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-26",
+      "horizon": 2,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.75,
+        "temperature": 81.75,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 91.921875,
+      "fields": [
+        "high_f",
+        "low_f",
+        "gust_mph"
+      ],
+      "high": 68,
+      "issued": "2026-12-24T06:00:06-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-26",
+      "horizon": 2,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.91,
+        "temperature": 81.75,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 91.98187499999999,
+      "fields": [
+        "high_f",
+        "low_f",
+        "gust_mph"
+      ],
+      "high": 67,
+      "issued": "2026-12-24T17:00:16-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2026-12-26",
+      "horizon": 3,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.75,
+        "temperature": 81.75,
+        "wind": 100
+      },
+      "weight": 80,
+      "points": 91.921875,
+      "fields": [
+        "high_f",
+        "low_f",
+        "gust_mph"
+      ],
+      "high": 69,
+      "issued": "2026-12-23T17:00:15-06:00"
     }
   ],
   "latest": {
-    "day": "2026-12-25",
-    "high_f": 61.0,
-    "low_f": 24.0,
+    "day": "2026-12-26",
+    "high_f": 71.6,
+    "low_f": 40.3,
     "precip_in": 0.0,
-    "wind_mph": 20.71,
-    "gust_mph": 29.0,
+    "wind_mph": null,
+    "gust_mph": 35.67,
     "warned": false,
     "warnings": [],
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "station": "KHQZ",
     "station_name": "Mesquite Metro Airport",
     "warning_counties": [
       "TXC113",
       "TXC257"
     ],
-    "observations_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=25&year2=2026&month2=12&day2=25",
-    "warnings_url": "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-25T06%3A00%3A00%2B00%3A00&endts=2026-12-26T06%3A00%3A00%2B00%3A00&only_new=false",
-    "retrieved_utc": "2026-12-26T23:03:40.223461+00:00",
+    "observations_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=26&year2=2026&month2=12&day2=26",
+    "warnings_url": "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-26T06%3A00%3A00%2B00%3A00&endts=2026-12-27T06%3A00%3A00%2B00%3A00&only_new=false",
+    "retrieved_utc": "2026-12-27T11:57:51.946542+00:00",
     "errors": [],
-    "precip_as_reported": "0.0",
-    "airport_precip_in": 0.0,
+    "precip_as_reported": "None",
+    "airport_precip_in": null,
     "actual_rain": 0.0,
     "precip_station": "USGS 08062000 near Crandall",
-    "precip_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2026-12-25&endDT=2026-12-26",
+    "precip_url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-08062000&parameter_code=00045&time=2026-12-26T06%3A00%3A00Z%2F2026-12-27T06%3A00%3A00Z&limit=1000&f=json",
     "intervals_present": 96,
     "intervals_expected": 96,
     "rain_status": "complete",
     "rain_fetch_error": null,
-    "gauge_evidence": "verification/evidence/obs-2026-12-25-dd49eca74c76a1ba.gz",
     "evidence_files": {
-      "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=25&year2=2026&month2=12&day2=25": "verification/evidence/obs-2026-12-25-15682cb7820a5ea1.gz",
-      "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-25T06%3A00%3A00%2B00%3A00&endts=2026-12-26T06%3A00%3A00%2B00%3A00&only_new=false": "verification/evidence/obs-2026-12-25-7d09e532fc380630.gz",
-      "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2026-12-25&endDT=2026-12-26": "verification/evidence/obs-2026-12-25-dd49eca74c76a1ba.gz"
+      "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=HQZ&data=all&year1=2026&month1=12&day1=26&year2=2026&month2=12&day2=27&tz=America%2FChicago&format=onlycomma&latlon=no&elev=no&missing=M&trace=T&direct=no&report_type=3&report_type=4": "verification/evidence/2026-12-26/metars26_060042782592.gz",
+      "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=26&year2=2026&month2=12&day2=26": "verification/evidence/2026-12-26/observations_url_060112492518.gz",
+      "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-26T06%3A00%3A00%2B00%3A00&endts=2026-12-27T06%3A00%3A00%2B00%3A00&only_new=false": "verification/evidence/2026-12-26/warnings_url_060112420723.gz",
+      "https://mesonet.agron.iastate.edu/json/cli.py?station=KDFW&year=2026": "verification/evidence/2026-12-26/climate_060112623339.gz",
+      "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-08062000&parameter_code=00045&time=2026-12-26T06%3A00%3A00Z%2F2026-12-27T06%3A00%3A00Z&limit=1000&f=json": "verification/evidence/2026-12-26/gauge-9ff55bef7b987119.gz"
     },
+    "wind_quality_note": "KHQZ 261550Z reports 160111G20KT. The archive daily maximum derives from this internally inconsistent wind group. Sustained wind is ungraded pending a corrected report. The peak gust of 31 kt is independently supported by the 6:50 p.m. CST observation.",
+    "gauge_service_note": "HTTP Error 503: Service Unavailable",
+    "gauge_evidence": "verification/evidence/2026-12-26/gauge-9ff55bef7b987119.gz",
     "gauge_approval": "Provisional"
   },
   "benchmarks": [
@@ -3498,6 +3627,19 @@
       "our_issue": "2026-12-23T17:00:15-06:00"
     },
     {
+      "day": "2026-12-26",
+      "horizon": 3,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-23T12:26:28-06:00",
+      "captured": "2026-12-23T16:59:50.887763-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.6,
+      "high": 71,
+      "ours": 69,
+      "our_issue": "2026-12-23T17:00:15-06:00"
+    },
+    {
       "day": "2026-12-24",
       "horizon": 0,
       "edition": "am",
@@ -3524,6 +3666,19 @@
       "our_issue": "2026-12-24T06:00:06-06:00"
     },
     {
+      "day": "2026-12-26",
+      "horizon": 2,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-24T05:06:24-06:00",
+      "captured": "2026-12-24T05:59:57.751733-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.6,
+      "high": 70,
+      "ours": 68,
+      "our_issue": "2026-12-24T06:00:06-06:00"
+    },
+    {
       "day": "2026-12-25",
       "horizon": 1,
       "edition": "pm",
@@ -3534,6 +3689,19 @@
       "actual": 61.0,
       "high": 61,
       "ours": 60,
+      "our_issue": "2026-12-24T17:00:16-06:00"
+    },
+    {
+      "day": "2026-12-26",
+      "horizon": 2,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-24T13:21:43-06:00",
+      "captured": "2026-12-24T16:55:12.243093-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.6,
+      "high": 70,
+      "ours": 67,
       "our_issue": "2026-12-24T17:00:16-06:00"
     },
     {
@@ -3548,6 +3716,45 @@
       "high": 60,
       "ours": 59,
       "our_issue": "2026-12-25T06:04:33-06:00"
+    },
+    {
+      "day": "2026-12-26",
+      "horizon": 1,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-25T05:06:21-06:00",
+      "captured": "2026-12-25T06:01:37.553706-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.6,
+      "high": 68,
+      "ours": 68,
+      "our_issue": "2026-12-25T06:04:33-06:00"
+    },
+    {
+      "day": "2026-12-26",
+      "horizon": 1,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-25T12:26:25-06:00",
+      "captured": "2026-12-25T16:59:45.050512-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.6,
+      "high": 72,
+      "ours": 68,
+      "our_issue": "2026-12-25T17:00:09-06:00"
+    },
+    {
+      "day": "2026-12-26",
+      "horizon": 0,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-26T05:06:33-06:00",
+      "captured": "2026-12-26T05:59:46.772537-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/99,95/forecast",
+      "actual": 71.6,
+      "high": 69,
+      "ours": 69,
+      "our_issue": "2026-12-26T06:01:39-06:00"
     }
   ]
 }
