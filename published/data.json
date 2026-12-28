@@ -2539,10 +2539,10 @@
       "parts": {
         "rain": 99.99,
         "temperature": 100,
-        "wind": 93.72
+        "wind": 96.0
       },
       "weight": 80,
-      "points": 98.81875,
+      "points": 99.24625,
       "fields": [
         "high_f",
         "wind_mph",
@@ -2559,11 +2559,11 @@
       "amount": 0.0,
       "parts": {
         "rain": 99.99,
-        "temperature": 84.5,
-        "wind": 93.72
+        "temperature": 85.0,
+        "wind": 96.0
       },
       "weight": 80,
-      "points": 92.0375,
+      "points": 92.68375,
       "fields": [
         "high_f",
         "low_f",
@@ -2581,11 +2581,11 @@
       "amount": 0.0,
       "parts": {
         "rain": 99.99,
-        "temperature": 84.5,
-        "wind": 93.72
+        "temperature": 85.0,
+        "wind": 96.0
       },
       "weight": 80,
-      "points": 92.0375,
+      "points": 92.68375,
       "fields": [
         "high_f",
         "low_f",
@@ -2603,11 +2603,11 @@
       "amount": 0.0,
       "parts": {
         "rain": 99.96000000000001,
-        "temperature": 87.0,
+        "temperature": 87.5,
         "wind": 97.47999999999999
       },
       "weight": 80,
-      "points": 93.825,
+      "points": 94.04375,
       "fields": [
         "high_f",
         "low_f",
@@ -2625,11 +2625,11 @@
       "amount": 0.0,
       "parts": {
         "rain": 99.99,
-        "temperature": 87.0,
+        "temperature": 87.5,
         "wind": 100
       },
       "weight": 80,
-      "points": 94.30875,
+      "points": 94.5275,
       "fields": [
         "high_f",
         "low_f",
@@ -2647,11 +2647,11 @@
       "amount": 0.0,
       "parts": {
         "rain": 99.83999999999999,
-        "temperature": 87.0,
+        "temperature": 87.5,
         "wind": 95.47999999999999
       },
       "weight": 80,
-      "points": 93.405,
+      "points": 93.62375,
       "fields": [
         "high_f",
         "low_f",
@@ -2665,9 +2665,9 @@
   "latest": {
     "day": "2026-12-27",
     "high_f": 59.0,
-    "low_f": 33.8,
+    "low_f": 34.0,
     "wind_mph": 17.26,
-    "gust_mph": 21.86,
+    "gust_mph": 23.0,
     "warned": false,
     "warnings": [],
     "date": "2026-12-27",
@@ -2679,23 +2679,24 @@
     ],
     "observations_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=27&year2=2026&month2=12&day2=27",
     "warnings_url": "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-27T06%3A00%3A00%2B00%3A00&endts=2026-12-28T06%3A00%3A00%2B00%3A00&only_new=false",
-    "retrieved_utc": "2026-12-28T11:51:56.021678+00:00",
+    "retrieved_utc": "2026-12-28T22:59:12.729112+00:00",
     "errors": [],
-    "precip_as_reported": "None",
-    "airport_precip_in": null,
+    "precip_as_reported": "0.0",
+    "airport_precip_in": 0.0,
     "actual_rain": 0.0,
     "precip_in": 0.0,
     "precip_station": "USGS 08062000 near Crandall",
-    "precip_url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-08062000&parameter_code=00045&time=2026-12-27T06%3A00%3A00Z%2F2026-12-28T06%3A00%3A00Z&limit=1000&f=json",
+    "precip_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2026-12-27&endDT=2026-12-28",
     "intervals_present": 96,
     "intervals_expected": 96,
     "rain_status": "complete",
     "rain_fetch_error": null,
     "gauge_service_note": "HTTP Error 503: Service Unavailable",
     "evidence_files": {
-      "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=27&year2=2026&month2=12&day2=27": "verification/evidence/2026-12-27/raw-055200396891.gz",
-      "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-27T06%3A00%3A00%2B00%3A00&endts=2026-12-28T06%3A00%3A00%2B00%3A00&only_new=false": "verification/evidence/2026-12-27/raw-055202965961.gz",
-      "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-08062000&parameter_code=00045&time=2026-12-27T06%3A00%3A00Z%2F2026-12-28T06%3A00%3A00Z&limit=1000&f=json": "verification/evidence/2026-12-27/raw-055228539161.gz"
+      "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2026&month1=12&day1=27&year2=2026&month2=12&day2=27": "verification/evidence/2026-12-27/pm-recheck-225916317583.gz",
+      "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2026-12-27T06%3A00%3A00%2B00%3A00&endts=2026-12-28T06%3A00%3A00%2B00%3A00&only_new=false": "verification/evidence/2026-12-27/pm-recheck-225919575099.gz",
+      "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-08062000&parameter_code=00045&time=2026-12-27T06%3A00%3A00Z%2F2026-12-28T06%3A00%3A00Z&limit=1000&f=json": "verification/evidence/2026-12-27/recheck-140720041102.gz",
+      "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2026-12-27&endDT=2026-12-28": "verification/evidence/2026-12-27/pm-recheck-225928357947.gz"
     },
     "gauge_approval": "Provisional"
   },
