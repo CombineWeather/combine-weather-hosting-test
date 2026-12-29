@@ -11,12 +11,12 @@
     "first": null,
     "peak_at": "2026-12-28T12:30:00+00:00",
     "peak": 4.0,
-    "count": 18,
+    "count": 22,
     "expected": 288
   },
   "actual_rain_onset_cst": null,
   "first_sensor": null,
   "earlier_coverage_incomplete": true,
   "grades": [],
-  "radar_frame_failures": 22
+  "radar_frame_failures": 0
 }
