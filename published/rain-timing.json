@@ -9,13 +9,14 @@
   },
   "radar": {
     "first": null,
-    "peak_at": "2026-12-29T14:55:00+00:00",
-    "peak": 4.5,
-    "count": 15,
+    "peak_at": "2026-12-29T12:55:00+00:00",
+    "peak": 7.5,
+    "count": 19,
     "expected": 288
   },
   "actual_rain_onset_cst": null,
   "first_sensor": null,
   "earlier_coverage_incomplete": true,
-  "grades": []
+  "grades": [],
+  "radar_frame_failures": 0
 }
