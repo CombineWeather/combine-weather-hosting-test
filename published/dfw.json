@@ -3179,22 +3179,135 @@
       ],
       "high": 69,
       "issued": "2026-12-28T17:00:26-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2027-01-01",
+      "horizon": 0,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.99,
+        "temperature": 90,
+        "wind": 88
+      },
+      "weight": 80,
+      "points": 93.37125,
+      "fields": [
+        "high_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 75,
+      "issued": "2027-01-01T06:04:15-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.99,
+        "temperature": 87.5,
+        "wind": 88
+      },
+      "weight": 80,
+      "points": 92.2775,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 73,
+      "issued": "2026-12-31T06:00:08-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.99,
+        "temperature": 87.5,
+        "wind": 88
+      },
+      "weight": 80,
+      "points": 92.2775,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 73,
+      "issued": "2026-12-31T17:04:05-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "am",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.51,
+        "temperature": 87.5,
+        "wind": 90
+      },
+      "weight": 80,
+      "points": 92.4725,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 74,
+      "issued": "2026-12-30T06:00:04-06:00"
+    },
+    {
+      "source": "Combine Weather",
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "pm",
+      "amount": 0.0,
+      "parts": {
+        "rain": 99.83999999999999,
+        "temperature": 90,
+        "wind": 88
+      },
+      "weight": 80,
+      "points": 93.315,
+      "fields": [
+        "high_f",
+        "low_f",
+        "wind_mph",
+        "gust_mph"
+      ],
+      "high": 75,
+      "issued": "2026-12-29T17:02:05-06:00"
     }
   ],
   "latest": {
-    "day": "2026-12-31",
-    "high_f": 67,
-    "low_f": 46,
+    "day": "2027-01-01",
+    "high_f": 77,
+    "low_f": 54,
     "precip_in": 0.0,
-    "wind_mph": 25,
-    "gust_mph": 31,
+    "wind_mph": 22,
+    "gust_mph": 27,
     "station": "KDFW",
     "warned": null,
     "errors": [],
-    "observations_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202701010639-KFWD-CDUS44-CLIDFW",
+    "observations_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202701020646-KFWD-CDUS44-CLIDFW",
     "actual_rain": 0.0,
     "evidence_files": {
-      "https://mesonet.agron.iastate.edu/json/cli.py?station=KDFW&year=2026": "verification/evidence/2026-12-31/actual-120102001649.gz"
+      "https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py?network=TX_ASOS&stations=HQZ&format=csv&year1=2027&month1=1&day1=1&year2=2027&month2=1&day2=1": "verification/evidence/2027-01-01/actual-0.gz",
+      "https://mesonet.agron.iastate.edu/api/1/vtec/sbw_interval.geojson?wfo=FWD&begints=2027-01-01T06%3A00%3A00%2B00%3A00&endts=2027-01-02T06%3A00%3A00%2B00%3A00&only_new=false": "verification/evidence/2027-01-01/actual-1.gz",
+      "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=08062000&parameterCd=00045&startDT=2027-01-01&endDT=2027-01-02": "verification/evidence/2027-01-01/actual-2.gz",
+      "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-08062000&parameter_code=00045&time=2027-01-01T06%3A00%3A00Z%2F2027-01-02T06%3A00%3A00Z&limit=1000&f=json": "verification/evidence/2027-01-01/actual-3.gz",
+      "https://mesonet.agron.iastate.edu/json/cli.py?station=KDFW&year=2027": "verification/evidence/2027-01-01/actual-4.gz"
     }
   },
   "websites": [
@@ -17899,6 +18012,21 @@
       "basis": "Late snapshot"
     },
     {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 7,
+      "edition": "am",
+      "metric": "high",
+      "value": 69,
+      "actual": 77,
+      "scope": "Dallas, TX",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas daily website widget",
+      "issued": null,
+      "captured": "2026-12-25T06:00:32.791245-06:00",
+      "basis": "Late snapshot"
+    },
+    {
       "source": "NBC 5",
       "day": "2026-12-25",
       "horizon": 0,
@@ -17996,6 +18124,21 @@
       "metric": "high",
       "value": 67,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Meteorologist regional website forecast",
+      "issued": "2026-12-24T21:54:32-06:00",
+      "captured": "2026-12-25T06:00:32.991047-06:00",
+      "basis": "Dated by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 7,
+      "edition": "am",
+      "metric": "high",
+      "value": 70,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "kind": "Meteorologist regional website forecast",
@@ -18304,6 +18447,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 7,
+      "edition": "pm",
+      "metric": "high",
+      "value": 71,
+      "actual": 77,
+      "scope": "Dallas, TX",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas daily website widget",
+      "issued": null,
+      "captured": "2026-12-25T16:59:55.669361-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "NBC 5",
       "day": "2026-12-26",
       "horizon": 1,
@@ -18394,6 +18552,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 7,
+      "edition": "pm",
+      "metric": "high",
+      "value": 72,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Meteorologist regional website forecast",
+      "issued": "2026-12-25T16:50:46-06:00",
+      "captured": "2026-12-25T16:59:56.270417-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "FOX 4",
       "day": "2026-12-26",
       "horizon": 1,
@@ -18484,6 +18657,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 7,
+      "edition": "pm",
+      "metric": "high",
+      "value": 73,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-25T16:58:04-06:00",
+      "captured": "2026-12-25T16:59:55.934539-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "CBS 11",
       "day": "2026-12-26",
       "horizon": 1,
@@ -18566,6 +18754,21 @@
       "metric": "high",
       "value": 68,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-25T14:48:04-06:00",
+      "captured": "2026-12-25T16:59:38.351178-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 7,
+      "edition": "pm",
+      "metric": "high",
+      "value": 68,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/",
       "kind": "Regional meteorologist website graphic",
@@ -18664,6 +18867,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "am",
+      "metric": "high",
+      "value": 72,
+      "actual": 77,
+      "scope": "Dallas, TX",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas daily website widget",
+      "issued": null,
+      "captured": "2026-12-26T05:59:59.502562-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "NBC 5",
       "day": "2026-12-26",
       "horizon": 0,
@@ -18754,6 +18972,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "am",
+      "metric": "high",
+      "value": 72,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2026-12-26T03:51:43-06:00",
+      "captured": "2026-12-26T05:59:55.467102-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "FOX 4",
       "day": "2026-12-26",
       "horizon": 0,
@@ -18844,6 +19077,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "am",
+      "metric": "high",
+      "value": 73,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-25T22:59:34+00:00",
+      "captured": "2026-12-26T05:59:57.654422-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "CBS 11",
       "day": "2026-12-26",
       "horizon": 0,
@@ -18934,6 +19182,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "am",
+      "metric": "high",
+      "value": 68,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-25T17:07:50-06:00",
+      "captured": "2026-12-26T05:59:47.250472-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "WFAA",
       "day": "2026-12-27",
       "horizon": 1,
@@ -19009,6 +19272,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "pm",
+      "metric": "high",
+      "value": 72,
+      "actual": 77,
+      "scope": "Dallas, TX",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas daily website widget",
+      "issued": null,
+      "captured": "2026-12-26T16:59:58.931496-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "NBC 5",
       "day": "2026-12-27",
       "horizon": 1,
@@ -19076,6 +19354,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2026-12-26T14:00:20-06:00",
+      "captured": "2026-12-26T16:59:58.747505-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "pm",
+      "metric": "high",
+      "value": 73,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "kind": "Regional meteorologist website forecast",
@@ -19159,6 +19452,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "pm",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-26T16:22:45+00:00",
+      "captured": "2026-12-26T16:59:59.077936-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "CBS 11",
       "day": "2026-12-27",
       "horizon": 1,
@@ -19226,6 +19534,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-north-texas-weather-forecast-12-26-2026/",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-26T10:10:33-06:00",
+      "captured": "2026-12-26T16:59:59.069243-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "pm",
+      "metric": "high",
+      "value": 73,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-north-texas-weather-forecast-12-26-2026/",
       "kind": "Regional meteorologist website graphic",
@@ -19309,6 +19632,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "am",
+      "metric": "high",
+      "value": 72,
+      "actual": 77,
+      "scope": "Dallas, TX",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas daily website widget",
+      "issued": null,
+      "captured": "2026-12-27T05:59:54.269369-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "NBC 5",
       "day": "2026-12-27",
       "horizon": 0,
@@ -19376,6 +19714,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2026-12-27T03:52:33-06:00",
+      "captured": "2026-12-27T05:59:59.970030-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "am",
+      "metric": "high",
+      "value": 73,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "kind": "Regional meteorologist website forecast",
@@ -19459,6 +19812,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "am",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-27T11:07:27+00:00",
+      "captured": "2026-12-27T05:59:58.740348-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "CBS 11",
       "day": "2026-12-27",
       "horizon": 0,
@@ -19534,6 +19902,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "am",
+      "metric": "high",
+      "value": 73,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-north-texas-weather-forecast-12-26-2026/",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-26T10:10:33-06:00",
+      "captured": "2026-12-27T05:59:58.855380-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "NBC 5",
       "day": "2026-12-28",
       "horizon": 1,
@@ -19586,6 +19969,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2026-12-27T16:52:24-06:00",
+      "captured": "2026-12-27T16:59:58.911871-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "pm",
+      "metric": "high",
+      "value": 73,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "kind": "Regional meteorologist website forecast",
@@ -19654,6 +20052,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "pm",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/news/north-texas-forecast-outlook-12-27-2026/",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-27T15:13:56-06:00",
+      "captured": "2026-12-27T16:59:58.861162-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "WFAA",
       "day": "2026-12-28",
       "horizon": 0,
@@ -19714,6 +20127,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "am",
+      "metric": "high",
+      "value": 72,
+      "actual": 77,
+      "scope": "Dallas, TX",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas daily website widget",
+      "issued": null,
+      "captured": "2026-12-28T05:59:54.869200-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "NBC 5",
       "day": "2026-12-28",
       "horizon": 0,
@@ -19766,6 +20194,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2026-12-28T03:20:51-06:00",
+      "captured": "2026-12-28T05:59:55.128944-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "am",
+      "metric": "high",
+      "value": 73,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "kind": "Regional meteorologist website forecast",
@@ -19834,6 +20277,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "am",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-28T08:15:53+00:00",
+      "captured": "2026-12-28T05:59:54.857427-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "CBS 11",
       "day": "2026-12-28",
       "horizon": 0,
@@ -19894,6 +20352,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "am",
+      "metric": "high",
+      "value": 72,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/video/near-freezing-temperatures-monday-morning-in-north-texas/",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-27T22:49:00-06:00",
+      "captured": "2026-12-28T05:59:44.779895-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "WFAA",
       "day": "2026-12-29",
       "horizon": 1,
@@ -19931,6 +20404,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "Dallas, TX",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas daily website widget",
+      "issued": null,
+      "captured": "2026-12-28T16:59:53.293660-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "pm",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
       "scope": "Dallas, TX",
       "url": "https://www.wfaa.com/weather",
       "kind": "Dallas daily website widget",
@@ -19984,6 +20472,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "pm",
+      "metric": "high",
+      "value": 73,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2026-12-28T16:32:42-06:00",
+      "captured": "2026-12-28T16:59:54.697939-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "FOX 4",
       "day": "2026-12-29",
       "horizon": 1,
@@ -20029,6 +20532,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "pm",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-28T22:35:59+00:00",
+      "captured": "2026-12-28T16:59:54.065592-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "CBS 11",
       "day": "2026-12-29",
       "horizon": 1,
@@ -20066,6 +20584,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-weather-temperatures-new-years-week-dec-28-2026/",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-28T16:48:21-06:00",
+      "captured": "2026-12-28T16:59:48.133585-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "pm",
+      "metric": "high",
+      "value": 72,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-weather-temperatures-new-years-week-dec-28-2026/",
       "kind": "Regional meteorologist website graphic",
@@ -20119,6 +20652,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "am",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "Dallas, TX",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas daily website widget",
+      "issued": null,
+      "captured": "2026-12-29T05:59:55.297515-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "NBC 5",
       "day": "2026-12-29",
       "horizon": 0,
@@ -20156,6 +20704,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2026-12-29T05:24:32-06:00",
+      "captured": "2026-12-29T05:59:55.884633-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "am",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "kind": "Regional meteorologist website forecast",
@@ -20209,6 +20772,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "am",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-29T08:18:32+00:00",
+      "captured": "2026-12-29T05:59:55.684869-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "CBS 11",
       "day": "2026-12-29",
       "horizon": 0,
@@ -20246,6 +20824,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-weather-temperatures-new-years-week-dec-28-2026/",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-28T22:28:55-06:00",
+      "captured": "2026-12-29T05:59:58.377201-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "am",
+      "metric": "high",
+      "value": 72,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-weather-temperatures-new-years-week-dec-28-2026/",
       "kind": "Regional meteorologist website graphic",
@@ -20276,6 +20869,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "Dallas",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas website widget",
+      "issued": null,
+      "captured": "2026-12-29T16:59:52.087794-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "pm",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
       "scope": "Dallas",
       "url": "https://www.wfaa.com/weather",
       "kind": "Dallas website widget",
@@ -20306,6 +20914,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2026-12-29T16:38:31-06:00",
+      "captured": "2026-12-29T16:59:52.535414-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "pm",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "kind": "Regional meteorologist website forecast",
@@ -20336,6 +20959,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2026-12-29T21:28:04+00:00",
+      "captured": "2026-12-29T16:59:56.541979-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "pm",
+      "metric": "high",
+      "value": 73,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.fox4news.com/weather",
       "kind": "Regional meteorologist website forecast",
@@ -20366,6 +21004,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/news/temperatures-to-warm-across-north-texas-as-2026-ends-heavy-rain-likely-by-the-weekend/",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2026-12-29T16:38:18-06:00",
+      "captured": "2026-12-29T16:59:48.975218-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "pm",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.cbsnews.com/texas/news/temperatures-to-warm-across-north-texas-as-2026-ends-heavy-rain-likely-by-the-weekend/",
       "kind": "Regional meteorologist website forecast",
@@ -20396,6 +21049,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "Dallas",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas website widget",
+      "issued": null,
+      "captured": "2026-12-30T05:59:53.588060-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "am",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
       "scope": "Dallas",
       "url": "https://www.wfaa.com/weather",
       "kind": "Dallas website widget",
@@ -20426,6 +21094,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Dated regional website forecast",
+      "issued": "2026-12-30T05:55:14-06:00",
+      "captured": "2026-12-30T05:59:53.280680-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "am",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "kind": "Dated regional website forecast",
@@ -20456,6 +21139,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-30T09:56:13+00:00",
+      "captured": "2026-12-30T05:59:57.289058-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "am",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.fox4news.com/weather",
       "kind": "Regional meteorologist website graphic",
@@ -20486,6 +21184,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/video/rain-chances-return-to-dfw-this-weekend/",
+      "kind": "Dated regional TV forecast on station website",
+      "issued": "2026-12-29T22:22:00-06:00",
+      "captured": "2026-12-30T05:59:38.036988-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "am",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.cbsnews.com/texas/video/rain-chances-return-to-dfw-this-weekend/",
       "kind": "Dated regional TV forecast on station website",
@@ -20509,6 +21222,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "pm",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "Dallas",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dated Dallas website widget",
+      "issued": null,
+      "captured": "2026-12-30T16:59:48.108727-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "NBC 5",
       "day": "2026-12-31",
       "horizon": 1,
@@ -20516,6 +21244,21 @@
       "metric": "high",
       "value": 68,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional website forecast",
+      "issued": "2026-12-30T16:33:10-06:00",
+      "captured": "2026-12-30T16:59:48.523939-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "pm",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "kind": "Regional website forecast",
@@ -20539,6 +21282,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "pm",
+      "metric": "high",
+      "value": 72,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": null,
+      "captured": "2026-12-30T16:59:48.592411-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "CBS 11",
       "day": "2026-12-31",
       "horizon": 1,
@@ -20546,6 +21304,21 @@
       "metric": "high",
       "value": 70,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/news/dallas-texas-weather-today-new-years-eve-forecast-fort-worth-temperature-12-30-26/",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-30T16:30:03-06:00",
+      "captured": "2026-12-30T16:59:38.671008-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "pm",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.cbsnews.com/texas/news/dallas-texas-weather-today-new-years-eve-forecast-fort-worth-temperature-12-30-26/",
       "kind": "Regional meteorologist website graphic",
@@ -20569,6 +21342,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "am",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "Dallas",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dated Dallas website widget",
+      "issued": null,
+      "captured": "2026-12-31T05:59:48.001102-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "NBC 5",
       "day": "2026-12-31",
       "horizon": 0,
@@ -20576,6 +21364,21 @@
       "metric": "high",
       "value": 68,
       "actual": 67,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional website forecast",
+      "issued": "2026-12-31T05:58:40-06:00",
+      "captured": "2026-12-31T05:59:59.527454-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "am",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
       "scope": "DFW / North Texas",
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "kind": "Regional website forecast",
@@ -20599,6 +21402,21 @@
       "basis": "Observed by cutoff"
     },
     {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "am",
+      "metric": "high",
+      "value": 72,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": null,
+      "captured": "2026-12-31T05:59:58.406145-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
       "source": "CBS 11",
       "day": "2026-12-31",
       "horizon": 0,
@@ -20611,6 +21429,126 @@
       "kind": "Regional meteorologist website graphic",
       "issued": "2026-12-30T22:28:15-06:00",
       "captured": "2026-12-31T05:59:44.453900-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "am",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/news/dallas-texas-weather-today-new-years-eve-forecast-fort-worth-temperature-12-30-26/",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-30T22:28:15-06:00",
+      "captured": "2026-12-31T05:59:44.453900-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "pm",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "Dallas, TX",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas website widget",
+      "issued": null,
+      "captured": "2026-12-31T16:59:57.425142-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "pm",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2026-12-31T16:50:28-06:00",
+      "captured": "2026-12-31T16:59:57.208625-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "pm",
+      "metric": "high",
+      "value": 73,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": null,
+      "captured": "2026-12-31T16:59:57.514485-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "CBS 11",
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "pm",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.cbsnews.com/texas/news/new-years-eve-weather-dallas-texas-celebrations-temperature-fort-worth-clima12-31-26/",
+      "kind": "Regional meteorologist website graphic",
+      "issued": "2026-12-31T12:08:24-06:00",
+      "captured": "2026-12-31T16:59:36.045368-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "WFAA",
+      "day": "2027-01-01",
+      "horizon": 0,
+      "edition": "am",
+      "metric": "high",
+      "value": 74,
+      "actual": 77,
+      "scope": "Dallas, TX",
+      "url": "https://www.wfaa.com/weather",
+      "kind": "Dallas website widget",
+      "issued": null,
+      "captured": "2027-01-01T05:59:54.221678-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "NBC 5",
+      "day": "2027-01-01",
+      "horizon": 0,
+      "edition": "am",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "kind": "Regional meteorologist website forecast",
+      "issued": "2027-01-01T03:58:51-06:00",
+      "captured": "2027-01-01T05:59:54.382826-06:00",
+      "basis": "Observed by cutoff"
+    },
+    {
+      "source": "FOX 4",
+      "day": "2027-01-01",
+      "horizon": 0,
+      "edition": "am",
+      "metric": "high",
+      "value": 75,
+      "actual": 77,
+      "scope": "DFW / North Texas",
+      "url": "https://www.fox4news.com/weather",
+      "kind": "Regional meteorologist website graphic",
+      "issued": null,
+      "captured": "2027-01-01T05:59:54.662869-06:00",
       "basis": "Observed by cutoff"
     }
   ],
@@ -29989,6 +30927,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 7,
+      "edition": "am",
+      "source": "WFAA",
+      "issued": "2026-12-24T23:04:45-06:00",
+      "captured": "2026-12-25T06:02:05.789943-06:00",
+      "url": "https://www.youtube.com/watch?v=SY7GRZiYKok",
+      "actual": 77,
+      "temp": "69\u00b0 / 45\u00b0F",
+      "kind": "Regional meteorologist TV forecast graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-25",
       "horizon": 0,
       "edition": "am",
@@ -30076,6 +31027,19 @@
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "actual": 67,
       "temp": "67\u00b0 / 45\u00b0F",
+      "kind": "Meteorologist regional website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 7,
+      "edition": "am",
+      "source": "NBC 5",
+      "issued": "2026-12-24T21:54:32-06:00",
+      "captured": "2026-12-25T06:00:32.991047-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "70\u00b0 / 48\u00b0F",
       "kind": "Meteorologist regional website forecast",
       "scope": "DFW / North Texas"
     },
@@ -30457,6 +31421,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 7,
+      "edition": "pm",
+      "source": "NBC 5",
+      "issued": "2026-12-25T16:50:46-06:00",
+      "captured": "2026-12-25T16:59:56.270417-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "72\u00b0 / 50\u00b0F",
+      "kind": "Meteorologist regional website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-26",
       "horizon": 1,
       "edition": "pm",
@@ -30535,6 +31512,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 7,
+      "edition": "pm",
+      "source": "FOX 4",
+      "issued": "2026-12-25T16:58:04-06:00",
+      "captured": "2026-12-25T16:59:55.934539-06:00",
+      "url": "https://www.fox4news.com/weather",
+      "actual": 77,
+      "temp": "73\u00b0 / 55\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-26",
       "horizon": 1,
       "edition": "pm",
@@ -30609,6 +31599,19 @@
       "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/",
       "actual": 67,
       "temp": "68\u00b0 / 47\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 7,
+      "edition": "pm",
+      "source": "CBS 11",
+      "issued": "2026-12-25T14:48:04-06:00",
+      "captured": "2026-12-25T16:59:38.351178-06:00",
+      "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/",
+      "actual": 77,
+      "temp": "68\u00b0 / 48\u00b0F",
       "kind": "Regional meteorologist website graphic",
       "scope": "DFW / North Texas"
     },
@@ -30730,6 +31733,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "am",
+      "source": "WFAA",
+      "issued": "2026-12-25T22:27:31-06:00",
+      "captured": "2026-12-26T05:58:18.626058-06:00",
+      "url": "https://www.youtube.com/watch?v=9wXevfhtzFQ",
+      "actual": 77,
+      "temp": "71\u00b0 / 53\u00b0F",
+      "kind": "Regional meteorologist video graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-26",
       "horizon": 0,
       "edition": "am",
@@ -30804,6 +31820,19 @@
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "actual": 67,
       "temp": "70\u00b0 / 46\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "am",
+      "source": "NBC 5",
+      "issued": "2026-12-26T03:51:43-06:00",
+      "captured": "2026-12-26T05:59:55.467102-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "72\u00b0 / 50\u00b0F",
       "kind": "Regional meteorologist website forecast",
       "scope": "DFW / North Texas"
     },
@@ -30886,6 +31915,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "am",
+      "source": "FOX 4",
+      "issued": "2026-12-25T16:59:34-06:00",
+      "captured": "2026-12-26T05:59:57.654422-06:00",
+      "url": "https://www.fox4news.com/weather",
+      "actual": 77,
+      "temp": "73\u00b0 / 55\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-26",
       "horizon": 0,
       "edition": "am",
@@ -30960,6 +32002,19 @@
       "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/",
       "actual": 67,
       "temp": "68\u00b0 / 47\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "am",
+      "source": "CBS 11",
+      "issued": "2026-12-25T17:07:50-06:00",
+      "captured": "2026-12-26T05:59:47.250472-06:00",
+      "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/",
+      "actual": 77,
+      "temp": "68\u00b0 / 48\u00b0F",
       "kind": "Regional meteorologist website graphic",
       "scope": "DFW / North Texas"
     },
@@ -31068,6 +32123,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "pm",
+      "source": "NBC 5",
+      "issued": "2026-12-26T14:00:20-06:00",
+      "captured": "2026-12-26T16:59:58.747505-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "73\u00b0 / 52\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-27",
       "horizon": 1,
       "edition": "pm",
@@ -31133,6 +32201,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "pm",
+      "source": "FOX 4",
+      "issued": "2026-12-26T10:22:45-06:00",
+      "captured": "2026-12-26T16:59:59.077936-06:00",
+      "url": "https://www.fox4news.com/weather",
+      "actual": 77,
+      "temp": "74\u00b0 / 55\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-27",
       "horizon": 1,
       "edition": "pm",
@@ -31194,6 +32275,19 @@
       "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-north-texas-weather-forecast-12-26-2026/",
       "actual": 67,
       "temp": "70\u00b0 / 49\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 6,
+      "edition": "pm",
+      "source": "CBS 11",
+      "issued": "2026-12-26T10:10:33-06:00",
+      "captured": "2026-12-26T16:59:59.069243-06:00",
+      "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-north-texas-weather-forecast-12-26-2026/",
+      "actual": 77,
+      "temp": "73\u00b0 / 54\u00b0F",
       "kind": "Regional meteorologist website graphic",
       "scope": "DFW / North Texas"
     },
@@ -31302,6 +32396,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "am",
+      "source": "WFAA",
+      "issued": "2026-12-26T22:55:28-06:00",
+      "captured": "2026-12-27T05:56:56.178031-06:00",
+      "url": "https://www.youtube.com/watch?v=lR-c-YcEv1U",
+      "actual": 77,
+      "temp": "72\u00b0 / 53\u00b0F",
+      "kind": "Regional meteorologist video graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-27",
       "horizon": 0,
       "edition": "am",
@@ -31363,6 +32470,19 @@
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "actual": 67,
       "temp": "70\u00b0 / 46\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "am",
+      "source": "NBC 5",
+      "issued": "2026-12-27T03:52:33-06:00",
+      "captured": "2026-12-27T05:59:59.970030-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "73\u00b0 / 52\u00b0F",
       "kind": "Regional meteorologist website forecast",
       "scope": "DFW / North Texas"
     },
@@ -31432,6 +32552,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "am",
+      "source": "FOX 4",
+      "issued": "2026-12-27T05:07:27-06:00",
+      "captured": "2026-12-27T05:59:58.740348-06:00",
+      "url": "https://www.fox4news.com/weather",
+      "actual": 77,
+      "temp": "74\u00b0 / 53\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-27",
       "horizon": 0,
       "edition": "am",
@@ -31493,6 +32626,19 @@
       "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-north-texas-weather-forecast-12-26-2026/",
       "actual": 67,
       "temp": "70\u00b0 / 49\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "am",
+      "source": "CBS 11",
+      "issued": "2026-12-26T10:10:33-06:00",
+      "captured": "2026-12-27T05:59:58.855380-06:00",
+      "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-north-texas-weather-forecast-12-26-2026/",
+      "actual": 77,
+      "temp": "73\u00b0 / 54\u00b0F",
       "kind": "Regional meteorologist website graphic",
       "scope": "DFW / North Texas"
     },
@@ -31588,6 +32734,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "pm",
+      "source": "WFAA",
+      "issued": "2026-12-27T11:59:52-06:00",
+      "captured": "2026-12-27T16:59:57.712506-06:00",
+      "url": "https://www.youtube.com/watch?v=EItg7SQHvAg",
+      "actual": 77,
+      "temp": "72\u00b0 / 53\u00b0F",
+      "kind": "Regional meteorologist video graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-28",
       "horizon": 1,
       "edition": "pm",
@@ -31636,6 +32795,19 @@
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "actual": 67,
       "temp": "70\u00b0 / 46\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "pm",
+      "source": "NBC 5",
+      "issued": "2026-12-27T16:52:24-06:00",
+      "captured": "2026-12-27T16:59:58.911871-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "73\u00b0 / 52\u00b0F",
       "kind": "Regional meteorologist website forecast",
       "scope": "DFW / North Texas"
     },
@@ -31692,6 +32864,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "pm",
+      "source": "FOX 4",
+      "issued": "2026-12-27T16:32:07-06:00",
+      "captured": "2026-12-27T16:59:54.111990-06:00",
+      "url": "https://media.foxtv.com/weather/kdfw/web_7_day.jpg",
+      "actual": 77,
+      "temp": "74\u00b0 / 54\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-28",
       "horizon": 1,
       "edition": "pm",
@@ -31740,6 +32925,19 @@
       "url": "https://www.cbsnews.com/texas/news/north-texas-forecast-outlook-12-27-2026/",
       "actual": 67,
       "temp": "70\u00b0 / 46\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 5,
+      "edition": "pm",
+      "source": "CBS 11",
+      "issued": "2026-12-27T15:13:56-06:00",
+      "captured": "2026-12-27T16:59:58.861162-06:00",
+      "url": "https://www.cbsnews.com/texas/news/north-texas-forecast-outlook-12-27-2026/",
+      "actual": 77,
+      "temp": "74\u00b0 / 53\u00b0F",
       "kind": "Regional meteorologist website graphic",
       "scope": "DFW / North Texas"
     },
@@ -31835,6 +33033,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "am",
+      "source": "NBC 5",
+      "issued": "2026-12-28T03:20:51-06:00",
+      "captured": "2026-12-28T05:59:55.128944-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "73\u00b0 / 52\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-28",
       "horizon": 0,
       "edition": "am",
@@ -31887,6 +33098,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "am",
+      "source": "FOX 4",
+      "issued": "2026-12-28T02:15:53-06:00",
+      "captured": "2026-12-28T05:59:54.857427-06:00",
+      "url": "https://www.fox4news.com/weather",
+      "actual": 77,
+      "temp": "74\u00b0 / 54\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-28",
       "horizon": 0,
       "edition": "am",
@@ -31935,6 +33159,19 @@
       "url": "https://www.cbsnews.com/texas/video/near-freezing-temperatures-monday-morning-in-north-texas/",
       "actual": 67,
       "temp": "68\u00b0 / 45\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "am",
+      "source": "CBS 11",
+      "issued": "2026-12-27T22:49:00-06:00",
+      "captured": "2026-12-28T05:59:44.779895-06:00",
+      "url": "https://www.cbsnews.com/texas/video/near-freezing-temperatures-monday-morning-in-north-texas/",
+      "actual": 77,
+      "temp": "72\u00b0 / 51\u00b0F",
       "kind": "Regional meteorologist website graphic",
       "scope": "DFW / North Texas"
     },
@@ -32017,6 +33254,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "pm",
+      "source": "WFAA",
+      "issued": "2026-12-28T16:54:27-06:00",
+      "captured": "2026-12-28T16:59:27.517031-06:00",
+      "url": "https://www.youtube.com/watch?v=ktVjgLlb3WQ",
+      "actual": 77,
+      "temp": "74\u00b0 / 52\u00b0F",
+      "kind": "Dated WFAA regional webcast graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-29",
       "horizon": 1,
       "edition": "pm",
@@ -32052,6 +33302,19 @@
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "actual": 67,
       "temp": "70\u00b0 / 46\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "pm",
+      "source": "NBC 5",
+      "issued": "2026-12-28T16:32:42-06:00",
+      "captured": "2026-12-28T16:59:54.697939-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "73\u00b0 / 52\u00b0F",
       "kind": "Regional meteorologist website forecast",
       "scope": "DFW / North Texas"
     },
@@ -32095,6 +33358,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "pm",
+      "source": "FOX 4",
+      "issued": "2026-12-28T16:35:59-06:00",
+      "captured": "2026-12-28T16:59:54.065592-06:00",
+      "url": "https://www.fox4news.com/weather",
+      "actual": 77,
+      "temp": "74\u00b0 / 55\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-29",
       "horizon": 1,
       "edition": "pm",
@@ -32130,6 +33406,19 @@
       "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-weather-temperatures-new-years-week-dec-28-2026/",
       "actual": 67,
       "temp": "70\u00b0 / 47\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 4,
+      "edition": "pm",
+      "source": "CBS 11",
+      "issued": "2026-12-28T16:48:21-06:00",
+      "captured": "2026-12-28T16:59:48.133585-06:00",
+      "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-weather-temperatures-new-years-week-dec-28-2026/",
+      "actual": 77,
+      "temp": "72\u00b0 / 52\u00b0F",
       "kind": "Regional meteorologist website graphic",
       "scope": "DFW / North Texas"
     },
@@ -32212,6 +33501,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "am",
+      "source": "NBC 5",
+      "issued": "2026-12-29T05:24:32-06:00",
+      "captured": "2026-12-29T05:59:55.884633-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "75\u00b0 / 55\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-29",
       "horizon": 0,
       "edition": "am",
@@ -32251,6 +33553,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "am",
+      "source": "FOX 4",
+      "issued": "2026-12-29T02:18:32-06:00",
+      "captured": "2026-12-29T05:59:55.684869-06:00",
+      "url": "https://www.fox4news.com/weather",
+      "actual": 77,
+      "temp": "75\u00b0 / 55\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-29",
       "horizon": 0,
       "edition": "am",
@@ -32286,6 +33601,19 @@
       "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-weather-temperatures-new-years-week-dec-28-2026/",
       "actual": 67,
       "temp": "70\u00b0 / 47\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "am",
+      "source": "CBS 11",
+      "issued": "2026-12-28T22:28:55-06:00",
+      "captured": "2026-12-29T05:59:58.377201-06:00",
+      "url": "https://www.cbsnews.com/texas/news/dallas-fort-worth-weather-temperatures-new-years-week-dec-28-2026/",
+      "actual": 77,
+      "temp": "72\u00b0 / 52\u00b0F",
       "kind": "Regional meteorologist website graphic",
       "scope": "DFW / North Texas"
     },
@@ -32355,6 +33683,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "pm",
+      "source": "WFAA",
+      "issued": "2026-12-29T16:38:55-06:00",
+      "captured": "2026-12-29T16:59:48.813418-06:00",
+      "url": "https://www.youtube.com/watch?v=3hcS2UMPRUo",
+      "actual": 77,
+      "temp": "74\u00b0 / 52\u00b0F",
+      "kind": "Dated WFAA regional forecast video",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-30",
       "horizon": 1,
       "edition": "pm",
@@ -32377,6 +33718,19 @@
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "actual": 67,
       "temp": "70\u00b0 / 46\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "pm",
+      "source": "NBC 5",
+      "issued": "2026-12-29T16:38:31-06:00",
+      "captured": "2026-12-29T16:59:52.535414-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "75\u00b0 / 55\u00b0F",
       "kind": "Regional meteorologist website forecast",
       "scope": "DFW / North Texas"
     },
@@ -32407,6 +33761,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "pm",
+      "source": "FOX 4",
+      "issued": "2026-12-29T15:28:04-06:00",
+      "captured": "2026-12-29T16:59:56.541979-06:00",
+      "url": "https://www.fox4news.com/weather",
+      "actual": 77,
+      "temp": "73\u00b0 / 54\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-30",
       "horizon": 1,
       "edition": "pm",
@@ -32429,6 +33796,19 @@
       "url": "https://www.cbsnews.com/texas/news/temperatures-to-warm-across-north-texas-as-2026-ends-heavy-rain-likely-by-the-weekend/",
       "actual": 67,
       "temp": "70\u00b0 / 46\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 3,
+      "edition": "pm",
+      "source": "CBS 11",
+      "issued": "2026-12-29T16:38:18-06:00",
+      "captured": "2026-12-29T16:59:48.975218-06:00",
+      "url": "https://www.cbsnews.com/texas/news/temperatures-to-warm-across-north-texas-as-2026-ends-heavy-rain-likely-by-the-weekend/",
+      "actual": 77,
+      "temp": "75\u00b0 / 55\u00b0F",
       "kind": "Regional meteorologist website forecast",
       "scope": "DFW / North Texas"
     },
@@ -32459,6 +33839,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "am",
+      "source": "WFAA",
+      "issued": "2026-12-29T22:40:19-06:00",
+      "captured": "2026-12-30T05:59:49.324086-06:00",
+      "url": "https://www.youtube.com/watch?v=_LBN0lWyHj0",
+      "actual": 77,
+      "temp": "High 74\u00b0F / low 52\u00b0F",
+      "kind": "Dated WFAA regional webcast",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-30",
       "horizon": 0,
       "edition": "am",
@@ -32481,6 +33874,19 @@
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "actual": 67,
       "temp": "High 70\u00b0F / low 46\u00b0F",
+      "kind": "Dated regional website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "am",
+      "source": "NBC 5",
+      "issued": "2026-12-30T05:55:14-06:00",
+      "captured": "2026-12-30T05:59:53.280680-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "High 75\u00b0F / low 55\u00b0F",
       "kind": "Dated regional website forecast",
       "scope": "DFW / North Texas"
     },
@@ -32511,6 +33917,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "am",
+      "source": "FOX 4",
+      "issued": "2026-12-30T03:56:13-06:00",
+      "captured": "2026-12-30T05:59:57.289058-06:00",
+      "url": "https://www.fox4news.com/weather",
+      "actual": 77,
+      "temp": "High 74\u00b0F / low 56\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-30",
       "horizon": 0,
       "edition": "am",
@@ -32537,6 +33956,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "am",
+      "source": "CBS 11",
+      "issued": "2026-12-29T22:22:00-06:00",
+      "captured": "2026-12-30T05:59:38.036988-06:00",
+      "url": "https://www.cbsnews.com/texas/video/rain-chances-return-to-dfw-this-weekend/",
+      "actual": 77,
+      "temp": "High 74\u00b0F / low 56\u00b0F",
+      "kind": "Dated regional TV forecast on station website",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-31",
       "horizon": 1,
       "edition": "pm",
@@ -32546,6 +33978,19 @@
       "url": "https://www.youtube.com/watch?v=x1hpjaNBVqo",
       "actual": 67,
       "temp": "High 68\u00b0F",
+      "kind": "Dated regional WFAA webcast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "pm",
+      "source": "WFAA",
+      "issued": "2026-12-30T16:31:52-06:00",
+      "captured": "2026-12-30T16:59:37.969366-06:00",
+      "url": "https://www.youtube.com/watch?v=x1hpjaNBVqo",
+      "actual": 77,
+      "temp": "High 74\u00b0F",
       "kind": "Dated regional WFAA webcast",
       "scope": "DFW / North Texas"
     },
@@ -32563,6 +34008,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "pm",
+      "source": "NBC 5",
+      "issued": "2026-12-30T16:33:10-06:00",
+      "captured": "2026-12-30T16:59:48.523939-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "High 75\u00b0F / low 55\u00b0F",
+      "kind": "Regional website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-31",
       "horizon": 1,
       "edition": "pm",
@@ -32572,6 +34030,19 @@
       "url": "https://www.cbsnews.com/texas/news/dallas-texas-weather-today-new-years-eve-forecast-fort-worth-temperature-12-30-26/",
       "actual": 67,
       "temp": "High 70\u00b0F / low 46\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 2,
+      "edition": "pm",
+      "source": "CBS 11",
+      "issued": "2026-12-30T16:30:03-06:00",
+      "captured": "2026-12-30T16:59:38.671008-06:00",
+      "url": "https://www.cbsnews.com/texas/news/dallas-texas-weather-today-new-years-eve-forecast-fort-worth-temperature-12-30-26/",
+      "actual": 77,
+      "temp": "High 75\u00b0F / low 56\u00b0F",
       "kind": "Regional meteorologist website graphic",
       "scope": "DFW / North Texas"
     },
@@ -32589,6 +34060,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "am",
+      "source": "WFAA",
+      "issued": "2026-12-31T00:15:16-06:00",
+      "captured": "2026-12-31T05:59:47.857583-06:00",
+      "url": "https://www.youtube.com/watch?v=dL0GSOkf_hc",
+      "actual": 77,
+      "temp": "High 74\u00b0F / low 63\u00b0F",
+      "kind": "Dated regional WFAA webcast",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-31",
       "horizon": 0,
       "edition": "am",
@@ -32598,6 +34082,19 @@
       "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
       "actual": 67,
       "temp": "High 68\u00b0F / low 55\u00b0F",
+      "kind": "Regional website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "am",
+      "source": "NBC 5",
+      "issued": "2026-12-31T05:58:40-06:00",
+      "captured": "2026-12-31T05:59:59.527454-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "High 75\u00b0F / low 55\u00b0F",
       "kind": "Regional website forecast",
       "scope": "DFW / North Texas"
     },
@@ -32615,6 +34112,19 @@
       "scope": "DFW / North Texas"
     },
     {
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "am",
+      "source": "CBS 11",
+      "issued": "2026-12-30T22:28:15-06:00",
+      "captured": "2026-12-31T05:59:44.453900-06:00",
+      "url": "https://www.cbsnews.com/texas/news/dallas-texas-weather-today-new-years-eve-forecast-fort-worth-temperature-12-30-26/",
+      "actual": 77,
+      "temp": "High 74\u00b0F / low 56\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
       "day": "2026-12-31",
       "horizon": 0,
       "edition": "am",
@@ -32626,6 +34136,110 @@
       "high": 67,
       "ours": 68,
       "our_issue": "2026-12-31T06:00:08-06:00"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-31T05:06:30-06:00",
+      "captured": "2026-12-31T05:55:06.393629-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/80,109/forecast",
+      "actual": 77,
+      "high": 74,
+      "ours": 73,
+      "our_issue": "2026-12-31T06:00:08-06:00"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "pm",
+      "source": "NBC 5",
+      "issued": "2026-12-31T16:50:28-06:00",
+      "captured": "2026-12-31T16:59:57.208625-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "High 75\u00b0F / low 55\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "pm",
+      "source": "CBS 11",
+      "issued": "2026-12-31T12:08:24-06:00",
+      "captured": "2026-12-31T16:59:36.045368-06:00",
+      "url": "https://www.cbsnews.com/texas/news/new-years-eve-weather-dallas-texas-celebrations-temperature-fort-worth-clima12-31-26/",
+      "actual": 77,
+      "temp": "High 74\u00b0F / low 54\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 1,
+      "edition": "pm",
+      "source": "NWS Fort Worth",
+      "issued": "2026-12-31T14:46:21-06:00",
+      "captured": "2026-12-31T16:59:04.989335-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/80,109/forecast",
+      "actual": 77,
+      "high": 72,
+      "ours": 73,
+      "our_issue": "2026-12-31T17:04:05-06:00"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 0,
+      "edition": "am",
+      "source": "WFAA",
+      "issued": "2026-12-31T22:05:02-06:00",
+      "captured": "2027-01-01T06:01:17.401538-06:00",
+      "url": "https://www.youtube.com/watch?v=ZiYHlMliujI",
+      "actual": 77,
+      "temp": "High 74\u00b0F / low 56\u00b0F",
+      "kind": "Dated regional WFAA webcast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 0,
+      "edition": "am",
+      "source": "NBC 5",
+      "issued": "2027-01-01T03:58:51-06:00",
+      "captured": "2027-01-01T05:59:54.382826-06:00",
+      "url": "https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/",
+      "actual": 77,
+      "temp": "High 75\u00b0F / low 60\u00b0F",
+      "kind": "Regional meteorologist website forecast",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 0,
+      "edition": "am",
+      "source": "CBS 11",
+      "issued": "2026-12-31T12:08:24-06:00",
+      "captured": "2026-12-31T16:59:36.045368-06:00",
+      "url": "https://www.cbsnews.com/texas/news/new-years-eve-weather-dallas-texas-celebrations-temperature-fort-worth-clima12-31-26/",
+      "actual": 77,
+      "temp": "High 74\u00b0F / low 54\u00b0F",
+      "kind": "Regional meteorologist website graphic",
+      "scope": "DFW / North Texas"
+    },
+    {
+      "day": "2027-01-01",
+      "horizon": 0,
+      "edition": "am",
+      "source": "NWS Fort Worth",
+      "issued": "2027-01-01T05:06:11-06:00",
+      "captured": "2027-01-01T05:59:42.857551-06:00",
+      "url": "https://api.weather.gov/gridpoints/FWD/80,109/forecast",
+      "actual": 77,
+      "high": 75,
+      "ours": 75,
+      "our_issue": "2027-01-01T06:04:15-06:00"
     }
   ]
 }
